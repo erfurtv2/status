@@ -31,7 +31,7 @@ document.querySelectorAll(".tab").forEach(tab => {
 /* STATUS DATA */
 const statusData = [
     { name: "Modelle", progress: 0 },
-    { name: "Gleislegung", progress: 0 },
+    { name: "Gleislegung", progress: 20 },
     { name: "Haltestellen", progress: 0 }
 ];
 
@@ -48,5 +48,6 @@ statusData.forEach(item => {
     `;
     statusList.appendChild(el);
 });
+
 
 
